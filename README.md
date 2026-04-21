@@ -1,2 +1,2 @@
 # im-genes2
-mi-imagen2-png
+mi-imagen2.png
